@@ -18,8 +18,6 @@
   </tr>
 </table>
 
-<div align="center">
-<br>
-<a href="https://www.ggstudio.store"><img src="https://raw.githubusercontent.com/GGStudioCFX/.github/main/profile/store-card.png" alt="GG Studio Store" width="430"></a>
-<a href="https://discord.gg/SdGaVsdYuT"><img src="https://invidget.switchblade.xyz/SdGaVsdYuT" alt="GG Studio Discord" width="430"></a>
-</div>
+<p align="center">
+<a href="https://www.ggstudio.store"><img src="https://raw.githubusercontent.com/GGStudioCFX/.github/main/profile/store-card.png" alt="GG Studio Store" width="400"></a>&nbsp;<a href="https://discord.gg/SdGaVsdYuT"><img src="https://invidget.switchblade.xyz/SdGaVsdYuT" alt="GG Studio Discord" width="400"></a>
+</p>

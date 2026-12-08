@@ -8,8 +8,6 @@
 <a href="https://discord.gg/SdGaVsdYuT"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FSdGaVsdYuT%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&label=Discord&logo=discord&logoColor=white&suffix=%20members&color=5865F2&style=for-the-badge&cacheSeconds=3600"></a>
 <a href="https://www.youtube.com/@SagginChair"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-GG%20Studio-FF0033?style=for-the-badge&logo=youtube&logoColor=white"></a>
 
-<h3>FiveM scripts and MLOs for Qbox, QBCore and ESX</h3>
-
 </div>
 
 ## Featured

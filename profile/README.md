@@ -8,6 +8,15 @@
 
 <table>
   <tr>
+    <td width="320"><a href="https://github.com/GGStudioCFX/gg_casino"><img src="https://raw.githubusercontent.com/GGStudioCFX/.github/main/profile/casino.png" alt="Casino Creator" width="320"></a></td>
+    <td>
+      <h3><a href="https://github.com/GGStudioCFX/gg_casino">Casino Creator</a></h3>
+      A free casino creator: slots, table games and player-owned casinos.
+      <br><br>
+      <a href="https://github.com/GGStudioCFX/gg_casino/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/GGStudioCFX/gg_casino?label=Download&style=for-the-badge&color=7900FF&cacheSeconds=3600"></a>
+    </td>
+  </tr>
+  <tr>
     <td width="320"><a href="https://github.com/GGStudioCFX/gg_lib"><img src="https://raw.githubusercontent.com/GGStudioCFX/.github/main/profile/gg-lib.png" alt="gg_lib" width="320"></a></td>
     <td>
       <h3><a href="https://github.com/GGStudioCFX/gg_lib">gg_lib</a></h3>
